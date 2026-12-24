@@ -10,4 +10,4 @@ Ever sat down to fix one bug and missed lunch? I made a tiny plant that takes ov
 
 I wrote a software renderer in Rust to bring Sprout to life on the CPU. In the tutorial he squats and stands on tiptoe using simulated poses, so you can try it with the camera off.
 
-[Explore the renderer](https://github.com/ne-jeyko/TouchGrass/tree/main/src/native/pet) · [Read the guide](https://github.com/ne-jeyko/TouchGrass#first-run)
+[Windows download](https://github.com/ne-jeyko/TouchGrass/releases/latest) · [Renderer](https://github.com/ne-jeyko/TouchGrass/tree/main/src/native/pet) · [Guide](https://github.com/ne-jeyko/TouchGrass#first-run)
